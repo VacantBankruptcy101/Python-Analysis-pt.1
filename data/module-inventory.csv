@@ -1,0 +1,7 @@
+Module,Lines,Role
+cada0001_alpha.py,335,Main loop and heuristic interpreter
+agent.py,259,LLM API client and tool-spec prompt
+dispatcher.py,419,Tool-call dispatch and response formatting
+netlist.py,326,Verilog parser graph model and writer
+analysis.py,335,Path depth cone and clock-domain analysis
+transform.py,409,Gate replacement buffering and optimization
